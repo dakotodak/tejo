@@ -7,7 +7,7 @@ Desarrollado de forma independiente con el apoyo de Claude como asistente de IA,
 * **Jugabilidad:** Acción lateral (run and gun) a lo largo de 5 niveles temáticos.
 * **Enfoque educativo:** Mensajes y datos curiosos sobre cultura y tradiciones de México.
 * **Presentación:** Proyecto exhibido en las Utopías de la SECTEI (Ciudad de México).
-* **Juega en línea:** [dakotodak.github.io](https://dakotodak.github.io)
+* **Juega en línea:** [dakotodak.github.io](https://dakotodak.github.io/tejo)
 
 ---
 
